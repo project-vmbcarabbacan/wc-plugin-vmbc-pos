@@ -2,7 +2,7 @@
 
 **Author:** Vincent Mark Carabbacan  
 **Email:** project.vmbcarabbacan@gmail.com | vmbcarabbacan@gmail.com  
-**Github:** project-vmbcarabbacan@gmail.com | vmbcarabbacan@gmail.com  
+**Github:** project-vmbcarabbacan | vmbcarabbacan
 **Version:** 1.0.0  
 
 ## Overview
